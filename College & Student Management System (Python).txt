@@ -1,0 +1,35 @@
+class College:
+    college = "LDC DEGREE COLLEGE PRAYAGRAJ"
+    contact_num = 9878989668
+    college_rank = 1
+
+    class Students:
+        def __init__(self, name, branch, years_sem, roll_num, phone_num):
+            self.name = name
+            self.branch = branch
+            self.years_sem = years_sem
+            self.roll_num = roll_num
+            self.phone_num = phone_num
+
+        def show(self):
+            print(f"Your name is: {self.name}")
+            print(f"Your branch is: {self.branch}")
+            print(f"Year and Semester: {self.years_sem}")
+            print(f"Your roll number is: {self.roll_num}")
+            print(f"Phone number is: {self.phone_num}")
+            print("______________________________________________")
+
+
+print("College Details")
+print(f"College Name: {College.college}")
+print(f"College Rank: {College.college_rank}")
+print(f"Contact Number: {College.contact_num}")
+print("______________________________________________")
+
+print("Student 1")
+s1 = College.Students("Sumit Pandey", "BCA", "1st Year - 2nd Semester", 38, 8181911857)
+s1.show()
+
+print("Student 2")
+s2 = College.Students("Saksham Pandey", "BCA", "1st Year - 2nd Semester", 39, 9616790294)
+s2.show()
